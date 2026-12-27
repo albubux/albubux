@@ -11,13 +11,18 @@
 [![AI Game Generator](https://img.shields.io/badge/AI_GAME_GENERATOR-7C3AED?style=for-the-badge)](https://albubux-game.com)
 [![Play Games](https://img.shields.io/badge/PLAY_GAMES-2563EB?style=for-the-badge)](https://albubux-game.com/games)
 [![Albubux Power](https://img.shields.io/badge/ALBUBUX_POWER-111827?style=for-the-badge)](https://albubux-power.com)
-[![Presale](https://img.shields.io/badge/BUBXP_PRESALE-8B5CF6?style=for-the-badge)](https://albubux-presale.com)
-
+[![BUBXP Presale Live](https://img.shields.io/badge/BUBXP_PRESALE-LIVE_NOW-00C853?style=for-the-badge)](https://albubux-presale.com)
 [![BNB Smart Chain](https://img.shields.io/badge/BNB_Smart_Chain-BEP--20-F0B90B?style=flat-square)](https://bscscan.com/token/0xE90AdaB34AD3e494e1391959cb6d18c468f2648C)
 [![Independent Audit](https://img.shields.io/badge/Block_Solutions-Audit-16803C?style=flat-square)](https://blocksolutions.tech/audits/albubux-power-bubxp)
 [![Technical Repository](https://img.shields.io/badge/Technical_Repository-GitHub-111827?style=flat-square)](https://github.com/albubux/Albubux-Power)
 
-</div>
+## 🟢 BUBXP PRESALE IS LIVE
+
+The official Albubux Power (BUBXP) token presale has officially launched and is currently open.
+
+Explore the ecosystem, discover the working AI Game Generator and participate in the ongoing presale.
+
+### [🚀 JOIN THE OFFICIAL PRESALE](https://albubux-presale.com)</div>
 
 ---
 
